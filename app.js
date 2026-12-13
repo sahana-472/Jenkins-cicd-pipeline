@@ -8,7 +8,7 @@ const server = http.createServer((req, res) => {
         'Content-Type': 'text/plain'
     });
 
-    res.end('Hello! Jenkins CI/CD Pipeline is working successfully.');
+    res.end('Hello! Jenkins automatic CI/CD deployment is working.');
 });
 
 if (require.main === module) {
